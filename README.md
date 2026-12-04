@@ -12,6 +12,7 @@ These days I build LLM-based services in Python and work with AI coding agents e
 
 **Selected projects**
 
+- [ai-code-review-casebook](https://github.com/lacostenycoder/ai-code-review-casebook): cases where AI-written code looked right but wasn't, what gave it away, and the correct fix
 - [health-vault](https://github.com/lacostenycoder/health-vault): EHR system with a Rails 7 API and a React + TypeScript front end, built around FHIR resources and HIPAA-style access control
 - [twin](https://github.com/lacostenycoder/twin): a tool-calling chat agent in Python (OpenAI API + Gradio) that answers questions about my career
 
